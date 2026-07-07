@@ -1,0 +1,5 @@
+# local Claude Code / IDE settings
+.claude/
+# harbor job output
+jobs*/
+ev_*/
